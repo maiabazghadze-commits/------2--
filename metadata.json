@@ -1,0 +1,6 @@
+{
+  "name": "ციკლობოტი - ვიზუალური პროგრამირება მე-2 კლასისთვის",
+  "description": "სახალისო ვიზუალური ბლოკური პროგრამირების გარემო მეორე კლასელებისთვის ციკლების (განმეორების) შესასწავლად.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
